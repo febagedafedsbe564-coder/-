@@ -1,0 +1,5 @@
+{
+  "name": "T-Shirt Pattern Extractor",
+  "description": "An AI-powered tool to extract graphic designs and patterns from short-sleeve t-shirt photos and convert them into transparent PNGs.",
+  "requestFramePermissions": []
+}
